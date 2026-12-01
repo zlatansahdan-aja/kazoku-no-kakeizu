@@ -1,0 +1,136 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #101827, #172554, #111827);
+    color: white;
+    min-height: 100vh;
+    text-align: center;
+}
+
+header {
+    padding: 30px 15px;
+    background: linear-gradient(90deg, #3b82f6, #9333ea);
+    box-shadow: 0 4px 20px #0005;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #f3e8ff;
+}
+
+.family {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 15px;
+}
+
+.generation {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.person {
+    width: 190px;
+    padding: 20px 10px;
+    border: 1px solid #6366f1;
+    border-radius: 15px;
+    background: #1e293b;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 0 12px #6366f133;
+}
+
+.person:hover,
+.person.active {
+    transform: translateY(-5px);
+    border-color: #e879f9;
+    box-shadow: 0 0 22px #a855f766;
+}
+
+.avatar {
+    display: block;
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.person h2 {
+    color: #f0abfc;
+    margin-bottom: 8px;
+}
+
+.person p {
+    font-size: 13px;
+    color: #cbd5e1;
+}
+
+.connector {
+    width: 2px;
+    height: 30px;
+    background: #a855f7;
+    margin: 0 auto;
+}
+
+.branch {
+    width: 50%;
+    height: 2px;
+    background: #a855f7;
+    margin: 0 auto;
+}
+
+.short {
+    height: 20px;
+}
+
+.profile {
+    width: min(90%, 500px);
+    margin: 30px auto;
+    padding: 25px;
+    background: #0f172a;
+    border: 1px solid #6366f1;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #6366f122;
+}
+
+.profile h2 {
+    color: #e879f9;
+    margin-bottom: 15px;
+}
+
+.profile p {
+    line-height: 2;
+    color: #e2e8f0;
+}
+
+footer {
+    padding: 25px 10px;
+    color: #c4b5fd;
+    font-size: 14px;
+}
+
+@media (max-width: 480px) {
+    .person {
+        width: 155px;
+    }
+
+    .generation {
+        gap: 12px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+}

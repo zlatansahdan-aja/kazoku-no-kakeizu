@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>わたしのかぞく</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>わたしのかぞく</h1>
+        <p>Watashi no Kazoku - Keluarga Saya</p>
+    </header>
+
+    <main>
+        <section class="family">
+
+            <div class="generation">
+                <button class="person" data-member="ayah">
+                    <span class="avatar">👨🏻</span>
+                    <h2>父</h2>
+                    <p>Chichi - Ayah</p>
+                </button>
+
+                <button class="person" data-member="ibu">
+                    <span class="avatar">👩🏻</span>
+                    <h2>母</h2>
+                    <p>Haha - Ibu</p>
+                </button>
+            </div>
+
+            <div class="connector"></div>
+            <div class="branch"></div>
+            <div class="connector short"></div>
+
+            <div class="generation">
+                <button class="person" data-member="kakak">
+                    <span class="avatar">👧🏻</span>
+                    <h2>姉</h2>
+                    <p>Ane - Kakak Perempuan</p>
+                </button>
+
+                <button class="person active" data-member="saya">
+                    <span class="avatar">🧑🏻</span>
+                    <h2>私</h2>
+                    <p>Watashi - Saya</p>
+                </button>
+            </div>
+
+        </section>
+
+        <section class="profile" aria-live="polite">
+            <h2 id="profile-title">私のプロフィール</h2>
+            <p id="profile-japanese">わたしです。</p>
+            <p id="profile-romaji">Watashi desu.</p>
+            <p id="profile-meaning">Ini adalah saya.</p>
+        </section>
+    </main>
+
+    <footer>
+        家族は私の宝物です。
+        <p>Keluarga adalah harta berharga saya.</p>
+    </footer>
+
+</body>
+</html>
